@@ -10,3 +10,4 @@ npm install -g protractor
 -----
 npm install jasmine-spec-reporter --save-dev
 -----
+npm install -g webdriver-manager
