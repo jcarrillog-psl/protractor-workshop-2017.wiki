@@ -11,3 +11,7 @@ npm install -g protractor
 npm install jasmine-spec-reporter --save-dev
 -----
 npm install -g webdriver-manager
+-----
+--use this command if there is a problem/error with node--
+npm install @types/node --save
+-----
