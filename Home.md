@@ -15,3 +15,16 @@ npm install -g webdriver-manager
 --use this command if there is a problem/error with node--
 npm install @types/node --save
 -----
+npm run test:headless
+-----
+npm install -g tslint typescript
+-----
+npm install -g tslint-react
+-----
+npm run lint --fix
+-----
+npm install tslint-config-airbnb --save-dev
+-----
+npm i tslib
+-----
+npm install tslint
