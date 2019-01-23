@@ -28,3 +28,4 @@ npm install tslint-config-airbnb --save-dev
 npm i tslib
 -----
 npm install tslint
+-----
